@@ -4,6 +4,13 @@
 - Only runtime javascript dependency is google's recaptcha, so maintenance can be minimal
 
 
+## Prerequisites
+
+- Node.js version from [.nvmrc](../.nvmrc), e.g. `nvm use`.
+- Corepack, which provides the Yarn version pinned in `package.json`:
+  `npm install --global corepack@0.37.0 && corepack enable`.
+
+
 ## Run
 
 ```sh

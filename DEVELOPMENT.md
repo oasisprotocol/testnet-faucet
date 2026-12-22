@@ -1,4 +1,9 @@
 ```sh
+# Node.js version from .nvmrc, and corepack for the Yarn version pinned in
+# faucet-frontend/package.json.
+nvm use
+npm install --global corepack@0.37.0 && corepack enable
+
 mkdir data
 (cd ./data && oasis-node registry entity init)
 
