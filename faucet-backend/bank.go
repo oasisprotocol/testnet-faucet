@@ -32,8 +32,8 @@ func (svc *Service) paratimeName(paratimeId string) string {
 }
 
 type FundRequest struct {
-	ParaTime *config.ParaTime
-	Account  *types.Address
+	ParaTime   *config.ParaTime
+	Account    *types.Address
 	EthAccount *ethCommon.Address
 
 	ConsensusAmount *types.Quantity
