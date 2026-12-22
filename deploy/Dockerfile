@@ -1,4 +1,4 @@
-FROM golang:1.22 AS backend_builder
+FROM golang:1.27-trixie AS backend_builder
 
 WORKDIR /usr/src/app
 
@@ -6,7 +6,7 @@ COPY faucet-backend/ /usr/src/app
 
 RUN go build .
 
-FROM node:26
+FROM node:26-trixie
 
 ENV COREPACK_HOME=/opt/corepack \
     COREPACK_ENABLE_DOWNLOAD_PROMPT=0

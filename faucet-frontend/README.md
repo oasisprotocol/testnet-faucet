@@ -20,7 +20,7 @@ yarn dev
 edit faucet-backend.toml
   web_root = "../faucet-frontend/dist"
 
-(cd ../faucet-backend && go1.17.6 build && ./faucet-backend)
+(cd ../faucet-backend && go build && ./faucet-backend)
 
 open http://localhost:8080/
 

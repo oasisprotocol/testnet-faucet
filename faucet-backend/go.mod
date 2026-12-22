@@ -1,10 +1,6 @@
 module github.com/oasisprotocol/tools/faucet-backend
 
-go 1.22
-
-toolchain go1.22.1
-
-require github.com/pelletier/go-toml/v2 v2.0.6
+go 1.27
 
 replace (
 	github.com/cometbft/cometbft => github.com/oasisprotocol/cometbft v0.37.2-oasis1
@@ -16,6 +12,7 @@ require (
 	github.com/ethereum/go-ethereum v1.13.12
 	github.com/oasisprotocol/oasis-core/go v0.2300.10
 	github.com/oasisprotocol/oasis-sdk/client-sdk/go v0.8.2
+	github.com/pelletier/go-toml/v2 v2.0.6
 	github.com/prometheus/client_golang v1.17.0
 )
 

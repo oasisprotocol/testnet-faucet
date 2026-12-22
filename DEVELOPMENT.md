@@ -7,7 +7,7 @@ npm install --global corepack@0.37.0 && corepack enable
 mkdir data
 (cd ./data && oasis-node registry entity init)
 
-(cd ./faucet-backend && go1.17.6 build)
+(cd ./faucet-backend && go build)
 (cd ./faucet-frontend && yarn)
 
 (cd ./faucet-frontend && CAPTCHA_SITE_KEY=asdh yarn dev) # dev-only key
