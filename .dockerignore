@@ -1,0 +1,9 @@
+.git
+data
+faucet-backend/faucet-backend
+faucet-backend/datadir
+faucet-backend/faucet-backend.test.toml
+faucet-frontend/node_modules
+faucet-frontend/.parcel-cache
+faucet-frontend/dist
+faucet-frontend/.yarn
