@@ -4,6 +4,13 @@
 - Only runtime javascript dependency is google's recaptcha, so maintenance can be minimal
 
 
+## Prerequisites
+
+- Node.js version from [.nvmrc](../.nvmrc), e.g. `nvm use`.
+- Corepack, which provides the Yarn version pinned in `package.json`:
+  `npm install --global corepack@0.37.0 && corepack enable`.
+
+
 ## Run
 
 ```sh
@@ -13,7 +20,7 @@ yarn dev
 edit faucet-backend.toml
   web_root = "../faucet-frontend/dist"
 
-(cd ../faucet-backend && go1.17.6 build && ./faucet-backend)
+(cd ../faucet-backend && go build && ./faucet-backend)
 
 open http://localhost:8080/
 
